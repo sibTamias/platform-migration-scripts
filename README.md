@@ -27,16 +27,7 @@ done
 
 Install only what you need (most migrations use `state_backup.sh` or `state_sync_full.sh`).
 
-## Maintainer
+## Contributing
 
-Development and tests live in the private repo [`sibTamias/local-scripts`](https://github.com/sibTamias/local-scripts).
-After changes are verified, copy scripts and docs here and push.
-
-```bash
-# from local-scripts checkout on maintainer machine:
-PUB=~/Projects/platform-migration-scripts
-cp state_backup.sh state_backup_full.sh state_sync_full.sh \
-   PLATFORM_STATE_MIGRATION_ru.md PLATFORM_STATE_MIGRATION_en.md "$PUB/"
-# edit $PUB docs if needed (URLs should point to this repo)
-cd "$PUB" && git add -A && git commit -m "sync from local-scripts" && git push
-```
+Edit scripts and docs in this repository. Test on your servers, then commit and push to `master`.
+Raw install URLs update immediately for all users.

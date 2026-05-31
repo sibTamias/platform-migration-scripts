@@ -17,9 +17,6 @@ chmod +x ~/bin/<script>.sh
 
 Per-script commands are at the start of each block below.
 
-> Development happens in private [`local-scripts`](https://github.com/sibTamias/local-scripts);
-> verified releases are published here for third-party users.
-
 ---
 ```
 ┌────────────────────────────────────────────────┐
