@@ -1,15 +1,17 @@
-# Dash Platform State Migration (server1 → server2)
+# Evonode state migration (dashmate)
 
-> Russian: [PLATFORM_STATE_MIGRATION_ru.md](./PLATFORM_STATE_MIGRATION_ru.md)
+Migrate **Evonode** (dashmate) node state between servers: **Core (L1)** and **Platform (L2)** as separate components.
+
+> Russian: [EVONODE_STATE_MIGRATION_ru.md](./EVONODE_STATE_MIGRATION_ru.md)
 
 ## Installing scripts
 
-Public repository: [`sibTamias/platform-migration-scripts`](https://github.com/sibTamias/platform-migration-scripts)
+Public repository: [`sibTamias/evonode-state-migration`](https://github.com/sibTamias/evonode-state-migration)
 
 On **any server** (source or target):
 
 ```bash
-BASE=https://raw.githubusercontent.com/sibTamias/platform-migration-scripts/master
+BASE=https://raw.githubusercontent.com/sibTamias/evonode-state-migration/master
 mkdir -p ~/bin
 curl -fsSL -o ~/bin/<script>.sh "$BASE/<script>.sh"
 chmod +x ~/bin/<script>.sh
@@ -25,10 +27,10 @@ Per-script commands are at the start of each block below.
 └────────────────────────────────────────────────┘
 ```
 
-**Script:** [`state_backup.sh`](https://github.com/sibTamias/platform-migration-scripts/blob/master/state_backup.sh)
+**Script:** [`state_backup.sh`](https://github.com/sibTamias/evonode-state-migration/blob/master/state_backup.sh)
 
 ```bash
-BASE=https://raw.githubusercontent.com/sibTamias/platform-migration-scripts/master
+BASE=https://raw.githubusercontent.com/sibTamias/evonode-state-migration/master
 mkdir -p ~/bin
 curl -fsSL -o ~/bin/state_backup.sh "$BASE/state_backup.sh"
 chmod +x ~/bin/state_backup.sh
@@ -312,10 +314,10 @@ ssh mno@<server2> 'rm -f ~/drive_abci_state_<ts>.tar.gz ~/tenderdash_state_<ts>.
 └────────────────────────────────────────────────┘
 ```
 
-**Script:** [`state_backup_full.sh`](https://github.com/sibTamias/platform-migration-scripts/blob/master/state_backup_full.sh)
+**Script:** [`state_backup_full.sh`](https://github.com/sibTamias/evonode-state-migration/blob/master/state_backup_full.sh)
 
 ```bash
-BASE=https://raw.githubusercontent.com/sibTamias/platform-migration-scripts/master
+BASE=https://raw.githubusercontent.com/sibTamias/evonode-state-migration/master
 curl -fsSL -o ~/bin/state_backup_full.sh "$BASE/state_backup_full.sh"
 chmod +x ~/bin/state_backup_full.sh
 ```
@@ -434,10 +436,10 @@ dashmate start
 └────────────────────────────────────────────────┘
 ```
 
-**Script:** [`state_sync_full.sh`](https://github.com/sibTamias/platform-migration-scripts/blob/master/state_sync_full.sh)
+**Script:** [`state_sync_full.sh`](https://github.com/sibTamias/evonode-state-migration/blob/master/state_sync_full.sh)
 
 ```bash
-BASE=https://raw.githubusercontent.com/sibTamias/platform-migration-scripts/master
+BASE=https://raw.githubusercontent.com/sibTamias/evonode-state-migration/master
 curl -fsSL -o ~/bin/state_sync_full.sh "$BASE/state_sync_full.sh"
 chmod +x ~/bin/state_sync_full.sh
 ```

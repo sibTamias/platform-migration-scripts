@@ -1,7 +1,8 @@
-# Dash Platform state migration scripts
+# Evonode state migration (dashmate)
 
-Public distribution of scripts and docs for migrating **Dash Platform (dashmate)**
-node state between servers (archive or rsync).
+Public scripts and docs for migrating **Evonode** node state between servers.
+**Core (L1)** and **Platform (L2)** are separate layers — transfer components as needed
+(archive tar or rsync).
 
 | Script | Purpose |
 |--------|---------|
@@ -11,13 +12,13 @@ node state between servers (archive or rsync).
 
 ## Documentation
 
-- **Russian:** [PLATFORM_STATE_MIGRATION_ru.md](./PLATFORM_STATE_MIGRATION_ru.md)
-- **English:** [PLATFORM_STATE_MIGRATION_en.md](./PLATFORM_STATE_MIGRATION_en.md)
+- **Russian:** [EVONODE_STATE_MIGRATION_ru.md](./EVONODE_STATE_MIGRATION_ru.md)
+- **English:** [EVONODE_STATE_MIGRATION_en.md](./EVONODE_STATE_MIGRATION_en.md)
 
 ## Quick install (on server)
 
 ```bash
-BASE=https://raw.githubusercontent.com/sibTamias/platform-migration-scripts/master
+BASE=https://raw.githubusercontent.com/sibTamias/evonode-state-migration/master
 mkdir -p ~/bin
 for s in state_backup.sh state_backup_full.sh state_sync_full.sh; do
   curl -fsSL -o ~/bin/$s "$BASE/$s"
